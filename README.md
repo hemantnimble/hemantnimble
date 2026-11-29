@@ -3,12 +3,10 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=hemantnimble&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-  <img src="https://img.shields.io/badge/CCNA%20200--301-In%20Progress-1BA0D7?style=flat&logo=cisco&logoColor=white" alt="CCNA in progress" />
   <a href="https://twitter.com/hemant_nimble"><img src="https://img.shields.io/twitter/follow/hemant_nimble?style=social" alt="Follow @hemant_nimble" /></a>
 </p>
 
-- 🌱 I'm currently preparing for the **CCNA 200-301** exam
-- 🔧 I'm building enterprise network labs in Cisco Packet Tracer and EVE-NG
+- 🌱 I'm currently building hands-on enterprise network labs in Cisco Packet Tracer and EVE-NG
 - 🐍 I'm learning network automation with Python (Netmiko) and Ansible
 - 💼 I'm open to **Network Engineer, NOC, and Network Support** roles
 - 📫 How to reach me: [nimblehemant@gmail.com](mailto:nimblehemant@gmail.com)
